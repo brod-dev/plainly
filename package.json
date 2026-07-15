@@ -1,0 +1,19 @@
+{
+  "name": "plainly",
+  "version": "1.0.0",
+  "description": "A terminal writing-clarity analyzer — readability scores and plain-language flags for your prose.",
+  "type": "module",
+  "bin": {
+    "plainly": "bin/plainly.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/plainly.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["writing", "readability", "editor", "prose", "cli", "flesch", "clarity"],
+  "license": "MIT",
+  "author": "brod-dev"
+}
